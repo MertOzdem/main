@@ -1,5 +1,19 @@
 [
 {
+    "id": "creative_demo",
+    "title": "Boyama Oyunu",
+    "subtitle": "",
+    "path": "Creative Demo/Game Module Creative DEMO.exe",
+    "downloadUrl": "",
+    "updateUrl": "",
+    "version": "1.0",
+    "iconUrl": "https://MertOzdem.github.io/main/icons/creative_demo.png",
+    "iconVersion": "1.0",
+    "tags": ["boyama"],
+    "downloadUrl2": "",
+    "updateUrl2": ""
+  },
+{
     "id": "kartopu_oyunu",
     "title": "Kartopu Oyunu",
     "subtitle": "",
