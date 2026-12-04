@@ -1,19 +1,5 @@
 [
 {
-    "id": "creative_demo",
-    "title": "Boyama Oyunu",
-    "subtitle": "",
-    "path": "Creative Demo/Game Module Creative DEMO.exe",
-    "downloadUrl": "",
-    "updateUrl": "",
-    "version": "1.0",
-    "iconUrl": "https://MertOzdem.github.io/main/icons/creative_demo.png",
-    "iconVersion": "1.0",
-    "tags": ["boyama"],
-    "downloadUrl2": "",
-    "updateUrl2": ""
-  },
-{
     "id": "kartopu_oyunu",
     "title": "Kartopu Oyunu",
     "subtitle": "",
@@ -152,6 +138,34 @@
     "tags": ["Oyun"],
     "downloadUrl2": "https://drive.google.com/uc?export=download&id=1RS8ltfbbo9lu89qp16opUKc8QBXgQXRT",
     "updateUrl2": "https://drive.google.com/uc?export=download&id=1RS8ltfbbo9lu89qp16opUKc8QBXgQXRT"
+  },
+{
+    "id": "neon_clash",
+    "title": "Neon Clash",
+    "subtitle": "",
+    "path": "Neon Clash/Neon Clash.exe",
+    "downloadUrl": "https://games.gamemodule.com.tr/games/neon_clash.zip",
+    "downloadUrl2": "https://drive.google.com/uc?export=download&id=1XIZXhc1JMoOUCHbUS33K_gvGbJUersjR",
+    "updateUrl": "https://games.gamemodule.com.tr/games/neon_clash.zip",
+    "updateUrl2": "https://drive.google.com/uc?export=download&id=1XIZXhc1JMoOUCHbUS33K_gvGbJUersjR",
+    "version": "1.0",
+    "iconUrl": "https://MertOzdem.github.io/main/icons/neon_clash.png",
+    "iconVersion": "1.0",
+    "tags": ["Oyun"]
+  },
+  {
+    "id": "neon_maze_defense",
+    "title": "Neon Maze Defense",
+    "subtitle": "",
+    "path": "Neon Maze Defense/Neon Maze Defense.exe",
+    "downloadUrl": "https://games.gamemodule.com.tr/games/neon_maze_defense.zip",
+    "downloadUrl2": "https://drive.google.com/uc?export=download&id=1Qh_7wUrj6wPDdnxLwbhHsULwriADYx4O",
+    "updateUrl": "https://games.gamemodule.com.tr/games/neon_maze_defense.zip",
+    "updateUrl2": "https://drive.google.com/uc?export=download&id=1Qh_7wUrj6wPDdnxLwbhHsULwriADYx4O",
+    "version": "1.0",
+    "iconUrl": "https://MertOzdem.github.io/main/icons/neon_maze_defense.png",
+    "iconVersion": "1.0",
+    "tags": ["Oyun"]
   },
 {
     "id": "harfler_tr",
@@ -684,33 +698,5 @@
     "tags": ["Egitici","EN"],
     "downloadUrl2": "https://drive.google.com/uc?export=download&id=1HbaIEK5lfmnkFCEExdJry2I99Xxdb5th",
     "updateUrl2": "https://drive.google.com/uc?export=download&id=1HbaIEK5lfmnkFCEExdJry2I99Xxdb5th"
-  },
-{
-    "id": "neon_clash",
-    "title": "Neon Clash",
-    "subtitle": "",
-    "path": "Neon Clash/Neon Clash.exe",
-    "downloadUrl": "https://games.gamemodule.com.tr/games/neon_clash.zip",
-    "downloadUrl2": "https://drive.google.com/uc?export=download&id=1XIZXhc1JMoOUCHbUS33K_gvGbJUersjR",
-    "updateUrl": "https://games.gamemodule.com.tr/games/neon_clash.zip",
-    "updateUrl2": "https://drive.google.com/uc?export=download&id=1XIZXhc1JMoOUCHbUS33K_gvGbJUersjR",
-    "version": "1.0",
-    "iconUrl": "https://MertOzdem.github.io/main/icons/neon_clash.png",
-    "iconVersion": "1.0",
-    "tags": ["Oyun"]
-  },
-  {
-    "id": "neon_maze_defense",
-    "title": "Neon Maze Defense",
-    "subtitle": "",
-    "path": "Neon Maze Defense/Neon Maze Defense.exe",
-    "downloadUrl": "https://games.gamemodule.com.tr/games/neon_maze_defense.zip",
-    "downloadUrl2": "https://drive.google.com/uc?export=download&id=1Qh_7wUrj6wPDdnxLwbhHsULwriADYx4O",
-    "updateUrl": "https://games.gamemodule.com.tr/games/neon_maze_defense.zip",
-    "updateUrl2": "https://drive.google.com/uc?export=download&id=1Qh_7wUrj6wPDdnxLwbhHsULwriADYx4O",
-    "version": "1.0",
-    "iconUrl": "https://MertOzdem.github.io/main/icons/neon_maze_defense.png",
-    "iconVersion": "1.0",
-    "tags": ["Oyun"]
   }
 ]
