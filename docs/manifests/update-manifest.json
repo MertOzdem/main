@@ -1,7 +1,7 @@
 {
-  "version": "3.7",
-  "downloadUrl": "https://game-module-games.mertozdem408.workers.dev/updates/GameModuleSetupV3.7.zip",
+  "version": "3.8",
+  "downloadUrl": "https://game-module-games.mertozdem408.workers.dev/updates/GameModuleSetupV3.8.zip",
   "downloadUrl2": "",
-  "sha256": "c9f1fef94e5fb530b42a6f3e834eb5f30c1c04b3058864ddfc19e8926eff3c7d",
-  "notes": "İyileştirmeler yapıldı."
+  "sha256": "39bb372fffab850a40bc2ce11242131932d75744de80db774db840aa95e7ab52",
+  "notes": "Mainmenu ses iyileştirmeleri yapıldı, ses ayarları (bass, middle...) eklendi."
 }
